@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 火(화) 기운 불꽃 — 24x24 게임 아이콘 스프라이트의 flame 경로를 확대 -->
+    <group
+        android:translateX="22.8"
+        android:translateY="22.8"
+        android:scaleX="2.6"
+        android:scaleY="2.6">
+        <path
+            android:fillColor="#FFF6D98A"
+            android:pathData="M12.6 2.2 C14 5.4 18.4 7.8 18.4 13 C18.4 17.6 15.6 20.8 12 20.8 C8.4 20.8 5.6 17.6 5.6 13 C5.6 10 7.6 8.2 9.4 5.8 C9.6 7.8 10.4 8.8 11.2 9.2 C11.2 6.8 11.8 4.2 12.6 2.2 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.55"
+            android:pathData="M12 12 C13.4 14 14.6 15.4 14.6 17 C14.6 18.8 13.4 20 12 20 C10.6 20 9.4 18.8 9.4 17 C9.4 15.4 10.6 14 12 12 Z" />
+    </group>
+</vector>

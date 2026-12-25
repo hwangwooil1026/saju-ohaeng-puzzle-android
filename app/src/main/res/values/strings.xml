@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">사주 오행 퍼즐 · 호쿠</string>
+
+    <!-- ==================================================================
+         AdMob ID (2026-12-26 발급 · AdMob 콘솔에서 실제 값 반영 완료)
+         AdMob 계정: hwangwooil203@gmail.com  /  게시자 ID: pub-2976640665747851
+
+         1) admob_app_id              : AdMob 콘솔 > 앱 > 사주 오행 퍼즐 · 호쿠 > 앱 설정 > 앱 ID
+         2) banner_ad_unit_id         : 광고 단위 > saju_ohaeng_bottom_banner (배너)
+         3) interstitial_ad_unit_id   : 광고 단위 > saju_ohaeng_next_stage_interstitial (전면)
+         4) rewarded_ad_unit_id       : 광고 단위 > saju_ohaeng_reward_ohang_double (보상형)
+
+         주의: 테스트 기기에서 실제 ID로 만든 광고를 누르면 무효 트래픽으로
+               계정이 정지될 수 있습니다. 테스트는 반드시 테스트 ID
+               (ca-app-pub-3940256099942544~3347511713 /
+                배너 ca-app-pub-3940256099942544/6300978111,
+                전면 ca-app-pub-3940256099942544/1033173712,
+                보상형 ca-app-pub-3940256099942544/5224354917)로만 하세요.
+         ================================================================== -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-2976640665747851~1076185894</string>
+    <string name="banner_ad_unit_id" translatable="false">ca-app-pub-2976640665747851/1044075504</string>
+    <string name="interstitial_ad_unit_id" translatable="false">ca-app-pub-2976640665747851/4408605446</string>
+    <string name="rewarded_ad_unit_id" translatable="false">ca-app-pub-2976640665747851/7389992003</string>
+</resources>
