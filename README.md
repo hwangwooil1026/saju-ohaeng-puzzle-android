@@ -73,3 +73,8 @@ AdMob 계정 `hwangwooil203@gmail.com` · 게시자 ID `pub-2976640665747851` ·
 
 `docs/index.html`을 GitHub Pages(`main` / `docs`)로 공개하면 https://hwangwooil1026.github.io/saju-ohaeng-puzzle-android/ 에 게시됩니다.
 게임 로비 하단의 **개인정보처리방침** 링크(`data-ext-url`)가 이 주소를 가리킵니다.
+
+## 5) 빌드 기록
+
+- 2026-12-26 GitHub Actions **Build AAB** run #1(`51811917328`) 성공 — 아티팩트 `SajuOhaengApp-aab-1`(app-release.aab 6.8MB, 디버그 서명)
+- 공용 업로드 키(`openhandworld-upload.jks`, alias `upload`)로 재서명한 Play 업로드용 번들: `SajuOhaengApp-v1.0.0-signed.aab` (6.7MB, `bundletool validate` 통과, 서명자 SHA-256 `13:A7:A9:2D:…:04:21:79`)
